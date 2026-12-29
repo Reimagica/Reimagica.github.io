@@ -7,8 +7,24 @@
     <meta name="description" content="Take a little ride through Junyang’s experiences, projects and everyday moments." />
     <title>Take the Journey — Junyang’s Web</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=bouquet" />
-    <script type="module" crossorigin src="./assets/index-BEb7KrfK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DfkJH5WG.css">
+    <script id="route-covers" type="application/json">{"about/hello":["./media/preview/junyang-8087746b5dc8e97a.webp 420w, ./media/preview/junyang-2c3489c3aa925c3d.webp 820w","(max-width: 640px) 202px, min(38vw, 400px)"],"about":["./media/preview/junyang-8087746b5dc8e97a.webp 420w, ./media/preview/junyang-2c3489c3aa925c3d.webp 820w","(max-width: 640px) 202px, min(38vw, 400px)"],"internships/meituan":["./media/preview/meyo-b96c95db2f398afc.webp 700w, ./media/preview/meyo-9de89eb0291ff056.webp 1280w","(max-width: 640px) calc(100vw - 80px), min(72vw, 800px)"],"internships/xdf":["./media/preview/xdf-62d91fdf5ea3fe49.webp 700w, ./media/preview/xdf-b5c9d52f75b42d5a.webp 1280w","(max-width: 640px) calc(100vw - 80px), min(72vw, 800px)"],"internships/baidu":["./media/preview/s15-88fb0d8891ac05e5.webp 360w, ./media/preview/s15-238f1c4ffab4e354.webp 520w","min(41vw, 231px)"],"projects/xunji":["./media/preview/welcome-eaa8ef2d368365a6.webp 1x",""],"projects":["./media/preview/welcome-eaa8ef2d368365a6.webp 1x",""],"projects/academic-site":["./media/preview/home-66dbc69e99c403bf.webp 700w, ./media/preview/home-4ae07be976434cda.webp 1280w","(max-width: 640px) calc(100vw - 80px), min(72vw, 800px)"],"projects/storybook":["./media/preview/book-9fa1d9e9b49b8711.webp 700w, ./media/preview/book-4dfe8353d07acd3c.webp 1210w","(max-width: 640px) calc(100vw - 80px), min(72vw, 800px)"],"life/small-days":["./media/preview/me-01-dfd336dbee85ac70.webp 1x",""],"life":["./media/preview/me-01-dfd336dbee85ac70.webp 1x",""],"life/friends":["./media/preview/friends-01-61e1e0450ebd53cf.webp 1x",""],"life/dolls":["./media/preview/dolls-01-69629dfe407f4235.webp 1x",""],"life/drawings":["./media/preview/art-01-3ad34eb8ec22fc81.webp 1x",""],"other/task4":["./media/preview/task4-ac427f94aeeea49f.webp 1x",""],"other":["./media/preview/task4-ac427f94aeeea49f.webp 1x",""],"other/gala29":["./media/preview/gala29-4a7ed7cdc97bfd8f.webp 1x",""],"other/outfits":["./media/preview/yuan-d0cc2fb8ac22cab8.webp 1x",""]}</script>
+    <script>
+      if (location.hash) {
+        const covers = JSON.parse(document.getElementById('route-covers').textContent);
+        const key = location.hash.slice(1);
+        if (Object.hasOwn(covers, key)) {
+          const [srcset, sizes] = covers[key];
+          const link = document.createElement('link');
+          link.rel = 'preload';
+          link.as = 'image';
+          link.imageSrcset = srcset;
+          if (sizes) link.imageSizes = sizes;
+          document.head.append(link);
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-B01c0--c.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-sdd9l29v.css">
   </head>
   <body>
     <a class="skip-link" href="#world">Skip to journey</a>
