@@ -1,0 +1,12 @@
+{
+  "reference": "characters/junyang-handdrawn-v1.png",
+  "format": "RGBA PNG",
+  "ride": {
+    "frames": ["ride-01.png", "ride-02.png", "ride-03.png", "ride-04.png"],
+    "width": 1164,
+    "height": 1351,
+    "alignment": "full-canvas"
+  },
+  "ending": { "file": "stand-bouquet.png", "width": 1086, "height": 1448, "flowers": ["red", "yellow", "blue", "purple"] },
+  "opening": { "file": "sit-listening.png", "width": 1199, "height": 1312 }
+}
